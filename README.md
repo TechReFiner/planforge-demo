@@ -29,6 +29,10 @@ A dependency-free TypeScript engine for floor planners with live quotes. Custome
 
 One-time payment. Exports from the free demo carry a watermark.
 
+## Support
+
+[Sponsor Tech ReFiner on GitHub](https://github.com/sponsors/TechReFiner) to support free tutorials and keep the live demo online. Sponsoring does not include the PlanForge source code.
+
 ## Contact
 
 [techrefiner.web.app](https://techrefiner.web.app) · techrefiner@gmail.com
